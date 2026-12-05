@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-crimson: #9b1226;
+  --color-crimson-dark: #7a0e1e;
+  --color-crimson-soft: #fbeaed;
+  --color-navy: #14213d;
+  --color-mist: #f4f5f7;
+}
+body { @apply bg-mist text-navy font-sans antialiased; }
+:focus-visible { outline: 2px solid #9b1226; outline-offset: 2px; }
+.card { @apply bg-white rounded-2xl border border-slate-200/80 shadow-sm; }
+.btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition cursor-pointer bg-crimson text-white hover:bg-crimson-dark; }
+.btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition cursor-pointer bg-white text-navy border border-slate-300 hover:bg-slate-50; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm; }
+@keyframes pulse-ring { 0% { transform: scale(.6); opacity: .7 } 100% { transform: scale(2.2); opacity: 0 } }
+.ring { animation: pulse-ring 2.2s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ring { animation: none } }
