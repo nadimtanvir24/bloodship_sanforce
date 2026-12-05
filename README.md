@@ -4,7 +4,7 @@
 
 **Connecting Blood. Connecting Lives.**
 
-Bloodship is an AI-powered emergency blood donation and coordination platform concept developed by **Team Sanforce** for **Aethermind Hackathon 2026**. Target market: Bangladesh. UN SDG 3 (Good Health and Well-being), target 3.8.
+Bloodship is an AI-powered emergency blood donation and coordination platform concept developed by **Team Sanforce** for **Aethermind National Innovation Challange 2026**. Target market: Bangladesh. UN SDG 3 (Good Health and Well-being), target 3.8.
 
 > **Disclaimer:** This repository contains a static/frontend-only demonstration prototype. It does not connect to real donors, hospitals, blood banks, or medical databases. All donors, hospitals, requests, statuses and statistics are fictional simulated data. It is not for emergency use and must not be used for real medical decisions.
 
